@@ -1,8 +1,8 @@
 {
-  "version": "3.0.8",
-  "build": 30008,
-  "size": 15261305,
-  "sha256": "155260611f8ddcdf4dc4b261d06872ad134d1b584413f06b1a3cb04067b5c0c0",
-  "payload_sha256": "8f2e2f921cd4e278eac74c9a57a79913dff0a3c4a4192fb1041b7d68650285f8",
-  "signature": "oOe8GTjR8qpkrkzkkzCF5FQFi4ANSIEY/YSXNHy+X8CFWu21fum6SDndvTndSE+TSnorUmFS73Pc7Q1i9h1uCA=="
+  "version": "3.0.9",
+  "build": 30009,
+  "size": 15262908,
+  "sha256": "fb4d9b3a57062180279670aadb58a1f61ec601bf53e989ec2e5ec700c45e6ff8",
+  "payload_sha256": "db69bb2a599ac37132e87ead86ce63e26ca5d8c152952f792e3e9a9187a05e1f",
+  "signature": "lg9uplsRGVHIElh7U4Z+4z+naERRyBgaODS+YHd08IBU2L4d80MaU8HWQBvQf5XGVcdBMr2EkpGIf4RtgifJAw=="
 }
